@@ -1,0 +1,48 @@
+\begin{headerbox}
+\begin{center}
+    {\LARGE 풀이}\\[4pt]
+    {\large Chapter 1 --- 시간 복잡도와 공간 복잡도}\\[2pt]
+    {\normalsize Mingeon Jeong \quad|\quad \today}
+\end{center}
+\end{headerbox}
+
+
+\section{시간 복잡도와 공간 복잡도}
+\begin{solution}
+    $S$의 모든 부분집합의 수는 $2^{|S|}$이고, 각 부분집합의 크기가 평균적으로 $|S|/2$이므로, 부분집합을 모두 출력하는 데 걸리는 시간복잡도는 $\mathcal{O}(|S| \cdot 2^{|S|})$이다.
+\end{solution}
+\begin{solution}
+    각 성분을 구하는데 $\mathcal{O}(N)$번의 곱셈과 덧셈이 필요하므로, 전체 시간복잡도는 $\mathcal{O}(N^3)$이다.
+\end{solution}
+\begin{solution}
+    자리수의 개수가 $\log_{10} X$이므로, 자리수의 합을 구하는 데 걸리는 시간복잡도는 $\mathcal{O}(\log X)$이다. 로그의 밑변환 공식에 의해 로그의 밑은 무엇이던 상관이 없다.
+\end{solution}
+
+\newpage
+
+% \begin{definition}[Sample definition]
+%   This is a sample definition. Use mathematical notation as usual.
+% \end{definition}
+
+% \begin{example}
+%   Here is a short example to illustrate the definition.
+% \end{example}
+
+% \begin{important}[Key idea]
+%   Put a particularly important lemma or idea in this colored box.
+% \end{important}
+
+% \begin{theorem}[Main theorem]
+%   State the theorem clearly.
+% \end{theorem}
+% \begin{proof}
+%   A suggested proof layout. You can use displayed equations and align environments:
+%   \begin{align*}
+%     a^2 + b^2 &= c^2,\\
+%     \implies a &= \sqrt{c^2 - b^2}.
+%   \end{align*}
+% \end{proof}
+
+% \begin{exercise}
+%   Prove that something interesting holds.
+% \end{exercise}

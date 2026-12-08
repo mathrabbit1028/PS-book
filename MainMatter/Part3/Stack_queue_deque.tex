@@ -306,6 +306,15 @@ int main() {
 \end{lstlisting}
 \end{code}
 
+\section{덱 트릭}
+
+다음 문제를 생각해보자.
+\begin{example} \label{ex: deque-trick}
+    (11003번) 길이 $N$인 수열 $A$와 정수 $L$이 주어진다. 모든 $1 \leq i \leq N$에 대해 구간 $[i-L+1, i]$에 속하는 수들 중 최솟값을 구하라. 구간의 시작점이 $1$보다 작은 경우에는 $1$부터 $i$까지의 수들 중 최솟값을 구하면 된다.
+\end{example}
+
+8212번도 덱 트릭
+
 \section{연습문제 A}
 \begin{problem}
     스택과 큐의 연산은 배열을 통해서 $O(1)$에 구현할 수 있다. 그렇다면 왜 배열을 쓰지 않고 굳이 별도의 자료구조를 만들어 사용할까?
@@ -393,6 +402,21 @@ int main() {
 \end{problem}
 \begin{problem}
     (2905번*) \url{https://www.acmicpc.net/problem/2905}
+\end{problem}
+
+\begin{problem}
+    (27916번*) $N$개의 아파트가 수직선 상에 있고, 각 아파트의 위치는 $A_i$로 표현된다. 각 아파트는 정확히 하나의 아파트 단지에 속해야 하고, 아파트 단지는 최소 $M$개의 아파트를 포함하는 연속된 번호를 가진 아파트의 집합이어야 한다. 다른 말로 모든 아파트 단지는 $[L, R]$로 표현될 수 있고, 이렇게 표현된다면 아파트 단지의 크기는 $A_R - A_L$이다. 다음 쿼리 $Q$개를 해결하는 프로그램을 작성하라.
+    \begin{itemize}
+        \item 아파트 단지의 크기를 $X_i$ 이하로 할 수 있는 아파트 단지의 구성 방법이 존재한다면 \texttt{1}을, 존재하지 않는다면 \texttt{0}을 출력하라.
+    \end{itemize}
+    $1 \leq A_1 < A_2 < \cdots < A_N \leq 10^9$, $0 \leq X_i \leq 10^9$이고 서브테스크마다 추가 제약 조건이 있다.
+    \begin{itemize}
+        \item (서브테스크 1) $N \leq 3 \times 10^5$, $M = N$, $Q = 1$
+        \item (서브테스크 2) $N \leq 1000$, $M \leq N$, $Q = 1$
+        \item (서브테스크 3) $N \leq 3 \times 10^5$, $M \leq N$, $Q = 1$
+        \item (서브테스크 4) $N \leq 1000$, $M \leq N$, $Q \leq 3 \times 10^5$
+        \item (서브테스크 5) $N \leq 3 \times 10^5$, $M \leq N$, $Q \leq 3 \times 10^5$
+    \end{itemize}
 \end{problem}
 
 \section{연습문제 C}

@@ -1,0 +1,109 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{kotex}
+\usepackage{parskip}
+
+% --- Encoding / font ---
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}       % UTF-8 input
+\usepackage{lmodern}              % good scalable font
+
+% --- Page layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% --- Packages for math/theorem/code ---
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{amsthm}
+\usepackage{bm}                   % bold math
+\usepackage{enumerate}
+\usepackage{extarrows}            % arrows
+
+% --- Theorem environments ---
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{solution}[theorem]{Solution}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% --- Nice boxes for important results / proofs ---
+\usepackage{tcolorbox}
+\tcbset{colback=white,colframe=black!50,boxrule=0.5pt,arc=3pt,auto outer arc}
+
+\newtcolorbox{important}[1][]{
+  breakable, fonttitle=\bfseries, title=#1, colback=yellow!6, colframe=orange!50
+}
+
+% Rounded, colored header box for chapter/section headers in Solutions
+\newtcolorbox{headerbox}{
+%   colback=blue!5,
+%   colframe=blue!60!black,
+  boxrule=0.8pt,
+  arc=6pt,
+  left=8pt, right=8pt, top=8pt, bottom=8pt
+}
+
+% --- Header / footer ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\lhead{Solution to Fundamentals of PS}
+\chead{}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\rhead{\nouppercase{\rightmark}}
+\cfoot{\thepage}
+
+% --- Hyperlinks & colors ---
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks = true,
+  linkcolor  = blue,
+  citecolor  = magenta,
+  urlcolor   = blue,
+  pdftitle   = {Solutions to Fundamentals of Problem Solving},
+  pdfauthor  = {Mingeon Jeong}
+}
+
+% --- Code listings (optional) ---
+\usepackage{listings}
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  numbers=left,
+  numbersep=6pt
+}
+
+% --- Shortcuts ---
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+
+% --- Document begins ---
+\begin{document}
+
+\include{Solutions/Part1/Complexity.tex}
+
+\include{Solutions/Part2/Sorting.tex}
+\include{Solutions/Part2/Prefix_sum.tex}
+\include{Solutions/Part2/Binary_search.tex}
+\include{Solutions/Part2/Parametric_search.tex}
+\include{Solutions/Part2/Parallel_binary_search.tex}
+\include{Solutions/Part2/Two_pointer.tex}
+\include{Solutions/Part2/Bitmask.tex}
+\include{Solutions/Part2/Value_Compression.tex}
+\include{Solutions/Part2/Sweeping.tex}
+\include{Solutions/Part2/Backtracking.tex}
+
+\end{document}
